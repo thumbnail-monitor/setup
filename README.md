@@ -17,7 +17,7 @@
 
 - Apple シリコンの Mac（M1以降）、macOS 14以降
 - Claude の契約（Max 推奨）と、ChatGPT の契約（Codex CLI を使う）。両方要ります。API キーは使いません
-- GitHub の組織 thumbnail-monitor への招待を、承諾済み（まだなら、最初に招待メールの「Join @thumbnail-monitor」を押してもらってください）
+- GitHub の組織 thumbnail-monitor への招待を、承諾済み（まだなら、最初に招待メールの「Join @thumbnail-monitor」を押してもらってください。GitHub のアカウントが無い・使ったことが無い時は、先に [GitHub を初めて使う方へ](github-first.md) を一緒に進めてください）
 - 空き容量 10GB 以上。全部で30〜60分ほど（回線によっては1時間を超えます）
 
 ## 手順（この順で）
