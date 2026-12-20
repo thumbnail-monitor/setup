@@ -4,7 +4,7 @@
 
 ## ① GitHub に登録する
 
-[github.com](https://github.com/) を開いて、右上の「Sign up」を押します。メールアドレス・パスワード・ユーザー名（英字の名前）を入れ、「国・地域」を選びます（日本を選んでください）。登録の途中で、メールに届く数字（確認コード）を入れます。
+[github.com](https://github.com/) を開いて、右上の「Sign up」を押します。メールアドレス・パスワード・ユーザー名（英字の名前）を入れ、「国・地域」の欄では住んでいる国・地域を選びます。登録の途中で、メールに届く数字（確認コード）を入れます。
 
 ![github.com の右上の「Sign up」](images/github-first/01b_signup_button.png)
 
@@ -22,7 +22,7 @@
 
 ## ④ 導入の手順へ
 
-[導入のページ](https://github.com/thumbnail-monitor/setup)を開き、そこから進めてください。このページは AI 向けです。自分でコマンドを打つ必要はありません。Claude Code に、このページの URL（https://github.com/thumbnail-monitor/setup）を貼って「このページを読んで、サムネ制作ツールを入れて」と頼んでください。
+[導入のページ](https://github.com/thumbnail-monitor/setup)を開き、そこから進めてください。このページは AI 向けです。ふだん使っている AI（Claude や ChatGPT のアプリなど）に、このページの URL（https://github.com/thumbnail-monitor/setup）を貼って「このページを読んで、サムネ制作ツールを入れて」と頼んでください。AI が1手ずつ案内します。AI が Mac を直接動かせない時は、AI が出す1行をターミナルに貼って進めます（Claude Code は途中の手順で入ります）。
 
 ![導入のページの上の部分](images/github-first/09b_setup_top.png)
 
