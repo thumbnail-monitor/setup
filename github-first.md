@@ -16,7 +16,7 @@
 
 ## ③ 届いたメールの緑のボタンを押す
 
-申込から2日以内（土日を除く）に、GitHub からメールが届きます。緑の「Join @thumbnail-monitor」ボタンを押せば完了です。招待は7日で切れます。
+申込から2日以内に、GitHub からメールが届きます。緑の「Join @thumbnail-monitor」ボタンを押せば完了です。招待は7日で切れます。
 
 ![招待のメールの見本。緑の「Join @thumbnail-monitor」ボタン](images/github-first/10_invite_mail_mihon.png)
 
